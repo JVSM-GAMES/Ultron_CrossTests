@@ -37,3 +37,13 @@ afirmar(conta_composta != 0.0006097251155937199)
 afirmar(0.1 + 0.2 = 0.3)
 afirmar(0.1 + 0.2 == 0.30000000000000004)
 afirmar(0.1 + 0.2 != 0.30000000000000001)
+
+comp_val = 10
+comp_val += 5
+afirmar(comp_val == 15)
+comp_val -= 3
+afirmar(comp_val == 12)
+comp_val *= 2
+afirmar(comp_val == 24)
+comp_val /= 5
+afirmar(comp_val == 4.8)
