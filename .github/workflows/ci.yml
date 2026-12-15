@@ -27,7 +27,7 @@ jobs:
       uses: actions/checkout@v4
 
     - name: "🛠️ Instalando a Toolchain C11 (Zig Compiler)"
-      uses: mlugg/setup-zig@v1
+      uses: mlugg/setup-zig@v2
       with:
         version: 0.13.0
 
