@@ -1,0 +1,13 @@
+classe Box:
+    deixe v = 77
+
+deixe b = novo Box()
+deixe flag = 0
+se flag == 1:
+    matar(b)
+senao:
+    imprimir(b.v)
+
+matar(b)
+b = novo Box()
+imprimir(b.v)

@@ -1,0 +1,11 @@
+classe Box:
+    deixe v = 42
+
+funcao worker(x):
+    deixe y = 1
+
+deixe b = novo Box()
+tarefa(worker, b)
+esperar_tarefas()
+matar(b)
+imprimir("CONCURRENT_SAFE_OK")

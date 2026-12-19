@@ -1,0 +1,6 @@
+classe Box:
+    deixe v = 10
+
+deixe b = novo Box()
+para i em range(3):
+    matar(b)

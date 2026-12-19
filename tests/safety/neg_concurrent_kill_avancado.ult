@@ -1,0 +1,10 @@
+classe Box:
+    deixe v = 10
+
+funcao worker(x):
+    deixe y = 1
+
+deixe b = novo Box()
+tarefa(worker, b).avancado()
+matar(b)
+esperar_tarefas()

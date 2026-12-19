@@ -1,0 +1,7 @@
+classe Box:
+    deixe v = 10
+
+deixe a = novo Box()
+deixe b = a
+matar(a)
+imprimir(b.v)

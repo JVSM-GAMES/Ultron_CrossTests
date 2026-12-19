@@ -1,0 +1,6 @@
+deixe int n = 42
+deixe s1 = f"item[{n}]_ok"
+imprimir(s1)
+
+deixe d = {"a": 1}
+imprimir(json.dumps(d))

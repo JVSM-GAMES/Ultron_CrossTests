@@ -37,7 +37,7 @@ embutir_c("printf(\"\\n\");")
 tentar {
     // Divisão Impossível O(1) -> Crash Seguro do SO
     a = 10 / 0
-} capturar(err) {
+}capturar(err) {
     imprimir(f"O Fogo Cruzado da RAM colapsou... Erro Isolado com sucesso: {err}")
 }
 

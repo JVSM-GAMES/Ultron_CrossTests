@@ -1,0 +1,9 @@
+funcao falhar_com_recurso():
+    deixe lista = [1, 2, 3]
+    deixe msg = f"erro_{tamanho(lista)}"
+    jogar msg
+
+tentar:
+    falhar_com_recurso()
+capturar err:
+    imprimir(err)

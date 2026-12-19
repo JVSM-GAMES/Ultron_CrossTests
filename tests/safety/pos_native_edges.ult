@@ -1,0 +1,30 @@
+classe Vec:
+    double x = 0.0
+    double y = 0.0
+    double dx = -1.25
+    double dy = 0.5
+
+    fn step():
+        meu.x += meu.dx
+        meu.y += meu.dy
+
+double soma = 0.0
+int k = 0
+enquanto k < 7:
+    deixe Vec v = novo Vec()
+    v.dx = -1.25 + k * 0.125
+    v.step()
+    v.step()
+    soma += v.x + v.y
+    k += 1
+imprimir(soma)
+
+double z = 0.0
+int j = 0
+enquanto j < 0:
+    z += j * 1.5
+    j += 1
+imprimir(z)
+
+int neg = -42
+imprimir(neg)
