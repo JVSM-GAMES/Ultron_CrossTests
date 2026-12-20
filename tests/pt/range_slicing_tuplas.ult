@@ -1,0 +1,88 @@
+// =====================================================================
+// Módulo 12: Range/Intervalo (1/2/3 args), Slicing Python e Tuplas
+// =====================================================================
+
+// 1. range() e intervalo() completos (stop, start/stop, step +/-/dinâmico/0)
+deixe int r_s1 = 0
+para ri em range(5):
+    r_s1 = r_s1 + ri
+afirmar(r_s1 == 10)
+
+deixe int r_s2 = 0
+para ri em range(2, 7):
+    r_s2 = r_s2 + ri
+afirmar(r_s2 == 20)
+
+deixe int r_s3 = 0
+para ri em range(10, 0, -2):
+    r_s3 = r_s3 + ri
+afirmar(r_s3 == 30)
+
+deixe int r_dyn = -3
+deixe int r_s4 = 0
+para ri em range(10, 0, r_dyn):
+    r_s4 = r_s4 + ri
+afirmar(r_s4 == 22)
+
+deixe int r_zero = 0
+deixe int r_s5 = 0
+para ri em intervalo(0, 10, r_zero):
+    r_s5 = r_s5 + 1
+afirmar(r_s5 == 0)
+
+deixe r_arr = range(10, 0, -2)
+afirmar(tamanho(r_arr) == 5)
+afirmar(r_arr[0] == 10)
+afirmar(r_arr[-1] == 2)
+
+// 2. Slicing Python e índices negativos em Arrays e Strings
+deixe sl_arr = [10, 20, 30, 40, 50]
+afirmar(sl_arr[-1] == 50)
+afirmar(tamanho(sl_arr[:1]) == 1)
+afirmar(sl_arr[:1][0] == 10)
+
+deixe sl_mid = sl_arr[2:-1]
+afirmar(tamanho(sl_mid) == 2)
+afirmar(sl_mid[0] == 30)
+afirmar(sl_mid[1] == 40)
+
+deixe sl_rev = sl_arr[::-1]
+afirmar(sl_rev[0] == 50)
+afirmar(sl_rev[-1] == 10)
+
+sl_arr[-1] = 99
+afirmar(sl_arr[4] == 99)
+
+deixe sl_txt = "Ultron"
+afirmar(sl_txt[-1] == "n")
+afirmar(sl_txt[:3] == "Ult")
+afirmar(sl_txt[1:-1] == "ltro")
+afirmar(sl_txt[::-1] == "nortlU")
+
+// 3. Tuplas nativas (criação, edição, slicing preservando tipo, conversões)
+deixe tp_vazia = ()
+afirmar(eh_tupla(tp_vazia) == verdadeiro)
+afirmar(tamanho(tp_vazia) == 0)
+
+deixe tp_um = (77,)
+afirmar(eh_tupla(tp_um) == verdadeiro)
+afirmar(tp_um[0] == 77)
+
+deixe tp = (10, 20, 30, 40)
+afirmar(eh_tupla(tp) == verdadeiro)
+tp[0] = 11
+tp[-1] = 44
+afirmar(tp[0] == 11)
+afirmar(tp[3] == 44)
+
+deixe tp_sub = tp[1:-1]
+afirmar(eh_tupla(tp_sub) == verdadeiro)
+afirmar(tamanho(tp_sub) == 2)
+afirmar(tp_sub[0] == 20)
+afirmar(tp_sub[1] == 30)
+
+deixe tp_conv = tupla([1, 2, 3])
+afirmar(eh_tupla(tp_conv) == verdadeiro)
+deixe ls_conv = lista(tp_conv)
+afirmar(eh_tupla(ls_conv) == falso)
+afirmar(tamanho(ls_conv) == 3)

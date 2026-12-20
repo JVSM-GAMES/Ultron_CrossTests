@@ -1,0 +1,80 @@
+// =====================================================================
+// Teste completo: Slicing Python + Indices Negativos + Tuplas Nativas
+// =====================================================================
+
+// 1. Parênteses matemáticos preservados
+afirmar((2 + 3) * 4 == 20)
+
+// 2. Slicing e índices negativos em Arrays
+deixe a = [10, 20, 30, 40, 50]
+afirmar(a[-1] == 50)
+afirmar(a[-2] == 40)
+
+deixe s1 = a[:1]
+afirmar(tamanho(s1) == 1)
+afirmar(s1[0] == 10)
+
+deixe s2 = a[2:-1]
+afirmar(tamanho(s2) == 2)
+afirmar(s2[0] == 30)
+afirmar(s2[1] == 40)
+
+deixe s3 = a[::2]
+afirmar(tamanho(s3) == 3)
+afirmar(s3[0] == 10)
+afirmar(s3[1] == 30)
+afirmar(s3[2] == 50)
+
+deixe rev = a[::-1]
+afirmar(tamanho(rev) == 5)
+afirmar(rev[0] == 50)
+afirmar(rev[4] == 10)
+
+// Edição com índice negativo
+a[-1] = 99
+afirmar(a[4] == 99)
+
+// 3. Slicing e índice negativo em Strings
+deixe nome = "Ultron"
+afirmar(nome[-1] == "n")
+afirmar(nome[:3] == "Ult")
+afirmar(nome[1:-1] == "ltro")
+afirmar(nome[::-1] == "nortlU")
+
+// 4. Tuplas nativas: criação (), (x,), (a, b, c), edição, slicing e conversão
+deixe t_vazia = ()
+afirmar(eh_tupla(t_vazia) == verdadeiro)
+afirmar(tamanho(t_vazia) == 0)
+
+deixe t_um = (42,)
+afirmar(eh_tupla(t_um) == verdadeiro)
+afirmar(tamanho(t_um) == 1)
+afirmar(t_um[0] == 42)
+
+deixe t = (10, 20, 30, 40)
+afirmar(eh_tupla(t) == verdadeiro)
+afirmar(t[-1] == 40)
+
+// Edição de tupla (direto e por índice negativo)
+t[0] = 11
+t[-1] = 44
+afirmar(t[0] == 11)
+afirmar(t[3] == 44)
+
+// Slicing de tupla preserva o tipo Tupla!
+deixe t_sub = t[1:-1]
+afirmar(eh_tupla(t_sub) == verdadeiro)
+afirmar(tamanho(t_sub) == 2)
+afirmar(t_sub[0] == 20)
+afirmar(t_sub[1] == 30)
+
+// Conversões tupla <-> lista
+deixe t_de_arr = tupla([1, 2, 3])
+afirmar(eh_tupla(t_de_arr) == verdadeiro)
+afirmar(t_de_arr[2] == 3)
+
+deixe l_de_tup = lista(t_de_arr)
+afirmar(eh_tupla(l_de_tup) == falso)
+afirmar(tamanho(l_de_tup) == 3)
+
+imprimir("SLICE_AND_TUPLES_OK")

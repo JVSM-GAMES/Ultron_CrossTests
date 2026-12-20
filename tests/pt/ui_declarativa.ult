@@ -1,0 +1,20 @@
+// =====================================================================
+// Módulo 13: UI Declarativa Nativa (ui_el, ui_frag, ui_texto, ui_pagina)
+// =====================================================================
+
+deixe ui_esc = ui_texto("<script>alert(\"x\")</script>")
+afirmar(ui_esc == "&lt;script&gt;alert(&quot;x&quot;)&lt;/script&gt;")
+
+deixe ui_btn = ui_el("button", { "className": "btn", "disabled": verdadeiro, "hidden": falso }, "Enviar")
+afirmar(ui_btn == "<button class=\"btn\" disabled>Enviar</button>")
+
+deixe ui_f = ui_frag([
+    ui_el("span", nulo, "A"),
+    falso,
+    nulo,
+    ui_el("span", nulo, "B")
+])
+afirmar(ui_f == "<span>A</span><span>B</span>")
+
+deixe ui_doc = ui_pagina({ "titulo": "Teste UI", "css": "/app.css" }, ui_el("main", nulo, "OK"))
+afirmar(ui_doc[:15] == "<!DOCTYPE html>")

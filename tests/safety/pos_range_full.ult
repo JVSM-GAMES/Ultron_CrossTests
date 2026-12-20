@@ -1,0 +1,61 @@
+// Teste abrangente de range() / intervalo() (paridade Python + 4-way FPU)
+
+deixe int s1 = 0
+para i em range(5):
+    s1 = s1 + i
+afirmar(s1 == 10)
+
+deixe int s2 = 0
+para i em range(2, 7):
+    s2 = s2 + i
+afirmar(s2 == 20)
+
+deixe int s3 = 0
+para i em range(1, 10, 2):
+    s3 = s3 + i
+afirmar(s3 == 25)
+
+// Step negativo constante
+deixe int s4 = 0
+para i em range(10, 0, -2):
+    s4 = s4 + i
+afirmar(s4 == 30)
+
+// Step dinamico em runtime (positivo, negativo e zero seguro)
+deixe int step_pos = 3
+deixe int s5 = 0
+para i em range(0, 10, step_pos):
+    s5 = s5 + i
+afirmar(s5 == 18)
+
+deixe int step_neg = -3
+deixe int s6 = 0
+para i em range(10, 0, step_neg):
+    s6 = s6 + i
+afirmar(s6 == 22)
+
+deixe int step_zero = 0
+deixe int s7 = 0
+para i em range(0, 10, step_zero):
+    s7 = s7 + 1
+afirmar(s7 == 0)
+
+// range() como expressao / lista (pre-alocacao exata)
+deixe lista = range(10, 0, -2)
+afirmar(tamanho(lista) == 5)
+afirmar(lista[0] == 10)
+afirmar(lista[4] == 2)
+
+// Alias PT-BR intervalo()
+deixe int s8 = 0
+para i em intervalo(1, 6):
+    s8 = s8 + i
+afirmar(s8 == 15)
+
+// Reducao 4-way FPU em for-range
+deixe float acc = 0.0
+para k em range(1, 1001):
+    acc = acc + k * 0.5
+afirmar(acc == 250250.0)
+
+imprimir("RANGE_FULL_OK")

@@ -45,6 +45,12 @@ importar "pt/switch_e_memoria.ult"
 testando("(PT-BR) Corrida de Dados")
 importar "pt/corrida_de_dados.ult"
 
+testando("(PT-BR) Range, Slicing Python e Tuplas")
+importar "pt/range_slicing_tuplas.ult"
+
+testando("(PT-BR) UI Declarativa Nativa")
+importar "pt/ui_declarativa.ult"
+
 print("---------------------------------------")
 print("Testing English")
 print("---------------------------------------")
