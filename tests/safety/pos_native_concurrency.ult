@@ -1,0 +1,11 @@
+estado = { "ok": 1 }
+deixe int soma = 0
+
+funcao inc_worker(arg):
+    soma++
+
+para i em range(50000):
+    tarefa(inc_worker, estado).avancado({"segura": "false"})
+
+esperar_tarefas()
+imprimir(soma)

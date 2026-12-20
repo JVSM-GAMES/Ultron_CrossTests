@@ -1,0 +1,10 @@
+deixe itens = []
+deixe int i = 0
+enquanto i < 10:
+    itens.append({"id": i, "nome": f"item_{i}", "ativo": verdadeiro})
+    i = i + 1
+deixe texto = json.dumps(itens)
+deixe lido = json.loads(texto)
+imprimir(tamanho(texto))
+imprimir(tamanho(lido))
+imprimir(texto)

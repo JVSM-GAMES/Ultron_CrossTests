@@ -85,6 +85,8 @@ expect_native_matches_c pos_native_edges.ult
 expect_native_matches_c pos_native_mutual_rec.ult
 expect_native_matches_c pos_native_strings_io.ult
 expect_native_matches_c pos_native_lists_objs.ult
+expect_native_matches_c pos_native_concurrency.ult
+expect_native_matches_c pos_native_json_dicts.ult
 
 echo "=========================================="
 echo "Safety Suite: PASS=$PASS FAIL=$FAIL"
