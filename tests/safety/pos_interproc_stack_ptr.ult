@@ -1,0 +1,17 @@
+classe Ponto:
+    double x = 3.0
+    double y = 4.0
+
+    fn dobrar():
+        meu.x += meu.x
+        meu.y += meu.y
+
+double funcao soma_ponto(Ponto p):
+    p.dobrar()
+    retornar p.x + p.y
+
+funcao rodar():
+    deixe Ponto pt = novo Ponto()
+    imprimir(soma_ponto(pt))
+
+rodar()

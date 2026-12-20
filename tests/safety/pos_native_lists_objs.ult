@@ -1,0 +1,26 @@
+classe Ponto:
+    double x = 1.0
+    double y = 2.0
+
+    fn passo():
+        meu.x += 0.5
+        meu.y += 1.5
+
+deixe lista = []
+int i = 0
+enquanto i < 200:
+    deixe Ponto p = novo Ponto()
+    p.x = i * 1.0
+    p.passo()
+    lista.append(p)
+    i += 1
+
+imprimir(tamanho(lista))
+double soma = 0.0
+int j = 0
+enquanto j < 200:
+    deixe Ponto q = lista[j]
+    q.passo()
+    soma += q.x + q.y
+    j += 1
+imprimir(soma)

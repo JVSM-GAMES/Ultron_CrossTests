@@ -1,0 +1,12 @@
+classe Alvo:
+    double hp = 50.0
+
+funcao eliminar(Alvo a):
+    matar(a)
+
+funcao rodar():
+    deixe Alvo t = novo Alvo()
+    eliminar(t)
+    imprimir("KILL_PARAM_SAFE_OK")
+
+rodar()

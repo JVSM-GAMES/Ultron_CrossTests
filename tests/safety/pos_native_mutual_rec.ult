@@ -1,0 +1,16 @@
+int funcao eh_par(int n):
+    se n == 0:
+        retornar 1
+    retornar eh_impar(n - 1)
+
+int funcao eh_impar(int n):
+    se n == 0:
+        retornar 0
+    retornar eh_par(n - 1)
+
+imprimir(eh_par(10))
+imprimir(eh_impar(10))
+imprimir(eh_impar(9))
+
+int min_i64 = -9223372036854775807 - 1
+imprimir(min_i64)

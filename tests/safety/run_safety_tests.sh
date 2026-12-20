@@ -79,7 +79,12 @@ expect_run_output pos_defer_throw.ult "erro_3"
 expect_run_output pos_fstr_and_json.ult $'item[42]_ok\n{"a":1}'
 expect_run_output pos_fstr_and_json.ult $'item[42]_ok\n{"a":1}' --lto
 expect_run_output pos_fstr_and_json.ult $'item[42]_ok\n{"a":1}' --fast-math
+expect_run_output pos_interproc_stack_ptr.ult "14"
+expect_run_output pos_kill_param_not_stack.ult "KILL_PARAM_SAFE_OK"
 expect_native_matches_c pos_native_edges.ult
+expect_native_matches_c pos_native_mutual_rec.ult
+expect_native_matches_c pos_native_strings_io.ult
+expect_native_matches_c pos_native_lists_objs.ult
 
 echo "=========================================="
 echo "Safety Suite: PASS=$PASS FAIL=$FAIL"

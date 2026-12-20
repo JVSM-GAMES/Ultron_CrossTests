@@ -1,0 +1,17 @@
+deixe s = "ultron"
+s = f"{s}_io"
+deixe copia = s
+s = f"{s}_{copia}"
+imprimir(s)
+imprimir(tamanho(s))
+
+escrever_arquivo("/tmp/ultron_native_io_test.dat", s)
+deixe arq = ler_arquivo("/tmp/ultron_native_io_test.dat")
+imprimir(arq.ok)
+imprimir(tamanho(arq.bytes))
+imprimir(arq.texto)
+remover_arquivo("/tmp/ultron_native_io_test.dat")
+
+deixe faltando = ler_arquivo("/tmp/ultron_native_io_nao_existe_999.dat")
+imprimir(faltando.ok)
+imprimir(tamanho(faltando.bytes))
