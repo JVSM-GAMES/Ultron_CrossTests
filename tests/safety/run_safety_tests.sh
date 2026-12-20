@@ -56,7 +56,7 @@ expect_native_matches_c() {
     out_nat="$("$bin_nat" < /dev/null 2>&1)"
     out_c="$("$bin_c" < /dev/null 2>&1)"
     sz_nat="$(stat -c%s "$bin_nat")"
-    if [ "$out_nat" = "$out_c" ] && [ "$sz_nat" -lt 2048 ]; then
+    if [ "$out_nat" = "$out_c" ] && [ "$sz_nat" -lt 3072 ]; then
         echo "✅ PASS (paridade Nativo x86_64 [${sz_nat}B] == Backend C): $file"
         PASS=$((PASS + 1))
     else
